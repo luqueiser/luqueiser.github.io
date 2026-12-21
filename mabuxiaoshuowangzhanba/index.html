@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抹布小说网站_免费在线阅读_热门连载书单推荐</title>
+<meta name="description" content="抹布小说网站专注提供免费在线小说阅读，汇聚都市、玄幻、悬疑、言情等热门连载与完结书单，清爽排版、移动端优化，随时畅读。">
+<meta name="keywords" content="抹布小说网站,免费在线阅读,热门小说连载,书单推荐,小说排行榜">
+<meta name="author" content="抹布小说网站">
+<meta property="og:title" content="抹布小说网站_免费在线阅读_热门连载书单推荐">
+<meta property="og:description" content="抹布小说网站聚合热门连载与完结小说，支持移动端清爽阅读，提供书单、榜单与阅读指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mabu-novel.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抹布小说网站",
+  "alternateName": "抹布小说",
+  "url": "https://www.mabu-novel.example/",
+  "description": "抹布小说网站提供免费在线阅读、热门小说连载、完结书单与排行榜，适配移动端的清爽阅读体验。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mabu-novel.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1d3f63;
+  --brand-soft:#e7eff7;
+  --accent:#c9773f;
+  --accent-soft:#fbeee2;
+  --ink:#1e2630;
+  --ink-2:#46525f;
+  --ink-3:#7a8696;
+  --line:#dfe5ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,99,.08);
+  --shadow-lg:0 14px 40px rgba(31,63,99,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4b87bd);
+  color:#fff;font-size:.82rem;display:grid;place-items:center;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+.nav a{
+  display:block;padding:.5rem .72rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:none;color:var(--brand-deep);
+  font-size:1.1rem;width:42px;height:42px;border-radius:10px;cursor:pointer;
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1d3f63 0%,#2f5d8c 55%,#3f7bb0 100%);
+  color:#fff;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(circle at 20% 30%,rgba(255,255,255,.16),transparent 60%),
+             radial-gradient(circle at 78% 60%,rgba(201,119,63,.28),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.55rem);line-height:1.32;margin:.2rem 0 1rem;font-weight:800}
+.hero p{color:#dbe7f3;font-size:1.02rem;margin:0 0 1.5rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b96733;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;line-height:1.2;color:#fff}
+.stat span{font-size:.82rem;color:#c3d5e7}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .85rem;color:#fff;font-weight:700}
+.hot-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hot-list li{
+  display:flex;gap:.7rem;align-items:center;background:rgba(255,255,255,.09);
+  padding:.55rem .75rem;border-radius:10px;transition:.2s;
+}
+.hot-list li:hover{background:rgba(255,255,255,.2);transform:translateX(3px)}
+.hot-rank{
+  flex:0 0 auto;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;background:rgba(255,255,255,.24);color:#fff;
+}
+.hot-rank.top{background:var(--accent);color:#fff}
+.hot-list a{color:#eaf3fb;font-size:.9rem;font-weight:600}
+.hot-list a:hover{color:#fff}
+.hot-list small{display:block;color:#b9cee0;font-weight:400;font-size:.76rem}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.sec-head{margin-bottom:1.6rem;max-width:70ch}
+.sec-head h2{font-size:clamp(1.32rem,2.4vw,1.75rem);margin:.2rem 0 .5rem;font-weight:800;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  text-transform:uppercase;color:var(--accent);
+}
+.sec-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ===== Search / Filter ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 280px;min-width:220px}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.4rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,140,.12)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--ink-3);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-3);margin-top:.6rem;min-height:1.4em}
+
+/* ===== Card grid ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c8d9ea}
+.card-cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-cover img{transform:scale(1.06)}
+.card-kind{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,63,99,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:7px;font-weight:700;
+}
+.card-body{padding:.95rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;color:var(--brand-deep);font-weight:800}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:.4rem}
+.card-actions{display:flex;gap:.4rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .6rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* ===== Feature columns ===== */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:.25s;
+}
+.feature:hover{border-color:#c8d9ea;box-shadow:var(--shadow)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:.7rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Article / editorial ===== */
+.editorial{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.article-card img{aspect-ratio:16/9;object-fit:cover}
+.article-inner{padding:1.1rem 1.15rem 1.2rem}
+.article-inner h3{margin:.35rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep)}
+.article-inner p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)}
+.article-foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-3);gap:.6rem;flex-wrap:wrap}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";font-size:1.1rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Stats band ===== */
+.band{
+  background:linear-gradient(135deg,#1d3f63,#33628f);color:#fff;border-radius:18px;
+  padding:2rem 1.6rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.4rem;
+}
+.band .stat b{font-size:1.9rem;color:#fff}
+.band .stat span{color:#c6d8e8;font-size:.85rem}
+
+/* ===== CTA ===== */
+.cta{
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.8rem;box-shadow:var(--shadow);
+}
+.cta h2{margin:.2rem 0 .6rem;color:var(--brand-deep);font-size:1.4rem}
+.cta p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta .btn-outline{background:#fff;border-color:var(--brand);color:var(--brand-deep)}
+.cta .btn-outline:hover{background:var(--brand-soft)}
+
+/* ===== Footer ===== */
+.site-footer{background:#152c45;color:#b9c9da;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.4px}
+.site-footer p{margin:0 0 .8rem;font-size:.87rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9c9da;font-size:.87rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fa3b8;
+}
+
+/* ===== Floating / Toast / Modal ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2630;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,30,44,.55);z-index:100;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;visibility:hidden;transition:.25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);transform:translateY(12px);transition:.25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.1rem}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.modal label{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:.35rem;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;font-family:inherit;margin-bottom:.8rem;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero p{max-width:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.7rem .8rem;font-size:.95rem}
+  .header-inner{padding:.6rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .band{padding:1.5rem 1.2rem}
+  .cta{padding:1.3rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.12rem}
+  .logo-mark{width:28px;height:28px}
+  .hero h1{font-size:1.52rem}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">抹</span>
+      <span>抹布小说网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#bookshelf">热门书单</a></li>
+        <li><a href="#features">阅读特色</a></li>
+        <li><a href="#news">连载动态</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">2026 年 12 月 · 抹布小说网站书单更新</span>
+        <h1>抹布小说网站，把好看的连载装进你的口袋</h1>
+        <p>抹布小说网站聚合都市、玄幻、悬疑、言情等热门题材，提供免费在线阅读、清爽排版与移动端专属阅读体验。无论通勤路上还是深夜床头，打开抹布小说网站即可连续追更，书单、榜单与阅读指南一站备齐。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bookshelf">浏览热门书单</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><span>在架小说</span></div>
+          <div class="stat"><b>96</b><span>每日新增章节</span></div>
+          <div class="stat"><b>4.8/5</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周榜单">
+        <h2>本周抹布小说网站热度榜</h2>
+        <ul class="hot-list">
+          <li><span class="hot-rank top">1</span><a href="#bookshelf">《长街旧灯录》<small>都市 · 已更新至第 412 章</small></a></li>
+          <li><span class="hot-rank top">2</span><a href="#bookshelf">《山海拾遗志》<small>玄幻 · 已更新至第 287 章</small></a></li>
+          <li><span class="hot-rank top">3</span><a href="#bookshelf">《第七个冬天》<small>悬疑 · 连载中</small></a></li>
+          <li><span class="hot-rank">4</span><a href="#bookshelf">《潮声以南》<small>言情 · 完结可读</small></a></li>
+          <li><span class="hot-rank">5</span><a href="#bookshelf">《铁轨与麦田》<small>现实 · 新书上架</small></a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Bookshelf -->
+  <section id="bookshelf">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Book Picks</span>
+        <h2>抹布小说网站热门书单与分类筛选</h2>
+        <p>在抹布小说网站里，选书不必东翻西找。输入书名关键词或点击下方标签，即可快速定位都市、玄幻、悬疑、言情、现实五大板块的代表作。每本书均附题材说明、更新状态与读者互动数据，帮你把时间花在真正想读的故事上。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索书名或题材</label>
+          <input id="searchInput" type="search" placeholder="输入书名、题材或关键词，例如：悬疑">
+        </div>
+        <div class="tags" role="group" aria-label="题材筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="都市">都市</button>
+          <button class="tag" data-tag="玄幻">玄幻</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="言情">言情</button>
+          <button class="tag" data-tag="现实">现实</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 8 本在架推荐，可按关键词与题材组合筛选。</p>
+
+      <div class="grid" id="bookGrid">
+        <article class="card" data-tag="都市" data-keyword="长街旧灯录 都市 老旧街区 手艺人 成长">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="《长街旧灯录》都市题材封面：夜色中的旧式街灯与长街" loading="lazy">
+            <span class="card-kind">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>《长街旧灯录》</h3>
+            <p>一条正在改造的老街，三代修灯人的手艺与心事。抹布小说网站评分 4.9，日更稳定，适合喜欢细腻群像的读者。</p>
+            <div class="card-meta">
+              <span>连载中 · 412 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="1268">♥ 1268</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="玄幻" data-keyword="山海拾遗志 玄幻 志怪 东方幻想 冒险">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=70" alt="《山海拾遗志》玄幻题材封面：云雾缭绕的山峦与远峰" loading="lazy">
+            <span class="card-kind">玄幻</span>
+          </div>
+          <div class="card-body">
+            <h3>《山海拾遗志》</h3>
+            <p>以志怪笔记为骨、东方幻想为翼，少年游历走访精怪遗事。世界观扎实，伏笔回收克制的长线玄幻作品。</p>
+            <div class="card-meta">
+              <span>连载中 · 287 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="1542">♥ 1542</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-keyword="第七个冬天 悬疑 推理 小镇 悬案">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="《第七个冬天》悬疑题材封面：雾中林地与冷色天光" loading="lazy">
+            <span class="card-kind">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《第七个冬天》</h3>
+            <p>小镇连续七年的冬天都会发生一桩旧案，返乡记者与退休刑警联手追查。节奏紧凑，线索自查友好。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 5 卷</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="987">♥ 987</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="言情" data-keyword="潮声以南 言情 海岛 治愈 双向奔赴">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=640&q=70" alt="《潮声以南》言情题材封面：海浪与海岸线日出" loading="lazy">
+            <span class="card-kind">言情</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮声以南》</h3>
+            <p>海岛小城的两段成长，一次错过与重逢。文风清淡，情绪细腻，抹布小说网站读者票选年度治愈作品。</p>
+            <div class="card-meta">
+              <span>已完结 · 全 268 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="2115">♥ 2115</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现实" data-keyword="铁轨与麦田 现实 铁路 迁徙 故乡">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=640&q=70" alt="《铁轨与麦田》现实题材封面：穿过田野的铁轨与山影" loading="lazy">
+            <span class="card-kind">现实</span>
+          </div>
+          <div class="card-body">
+            <h3>《铁轨与麦田》</h3>
+            <p>两代铁路人与一片麦田的迁徙史。以普通人的日常记录时代变化，语言克制，后劲绵长。</p>
+            <div class="card-meta">
+              <span>新书上架 · 46 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="642">♥ 642</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-keyword="天台便利店 都市 深夜 生活流 群像">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=640&q=70" alt="《天台便利店》都市题材封面：夜晚亮灯的街边便利店橱窗" loading="lazy">
+            <span class="card-kind">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>《天台便利店》</h3>
+            <p>二十四小时营业的便利店，接待失眠人、失恋人、赶路的人。短篇连缀，随读随停，很适合通勤碎片时间。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 3 季</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="1330">♥ 1330</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="玄幻" data-keyword="云上铸剑人 玄幻 匠人 仙侠 门派">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=640&q=70" alt="《云上铸剑人》玄幻题材封面：山顶云海与开阔天空" loading="lazy">
+            <span class="card-kind">玄幻</span>
+          </div>
+          <div class="card-body">
+            <h3>《云上铸剑人》</h3>
+            <p>不会御剑的铸剑师，却造出了所有名剑。以匠人视角写仙侠，器物描写细致，战斗场面偏写实。</p>
+            <div class="card-meta">
+              <span>连载中 · 第 2 卷</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="1084">♥ 1084</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-keyword="旧港回声 悬疑 港口 档案 解谜">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=640&q=70" alt="《旧港回声》悬疑题材封面：清晨港湾与停泊船只" loading="lazy">
+            <span class="card-kind">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧港回声》</h3>
+            <p>一份被涂改的港口档案，牵出三十年前的失踪案。以物证推进，不靠巧合，适合逻辑推演爱好者。</p>
+            <div class="card-meta">
+              <span>已完结 · 全 189 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="865">♥ 865</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="sec-alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2>抹布小说网站的阅读体验主张</h2>
+        <p>好的小说网站，先让阅读这件事本身变得轻松。抹布小说网站从排版、加载到章节讲解，围绕“读得进去、读得舒服”做减法和加法。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">✦</div>
+          <h3>清爽正文排版</h3>
+          <p>正文行距、字号与段落间距按长时间阅读调校，夜间与白天模式随系统切换，减少长篇章回阅读时的视觉疲劳。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>章节页面轻量加载</h3>
+          <p>抹布小说网站对章节页做图片延迟加载与结构精简，弱网环境下也能快速打开下一章，翻页不打断阅读节奏。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">▣</div>
+          <h3>移动端优先布局</h3>
+          <p>从手机到平板再到桌面，书单、筛选与章节导航自适应重排，单手可操作，公交地铁上也能顺畅追更。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">◈</div>
+          <h3>书单与榜单并行</h3>
+          <p>除了题材分类，抹布小说网站还提供编辑精选书单、热度榜与完结榜，帮助读者在不同阶段找到合适的下一本。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">✎</div>
+          <h3>读者互动与标记</h3>
+          <p>点赞、收藏与评论区让好故事被更多人看见；你可以把想读的书先存进书架，再慢慢挑选合适的开读时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">☞</div>
+          <h3>阅读指南与避坑提示</h3>
+          <p>针对不同题材给出开读建议、进度分段与追更节奏提示，避免因为信息过载而难以坚持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>抹布小说网站连载动态与 Editorial 精选</h2>
+        <p>每周更新一次站内观察，记录新书上线、完结收官与读者讨论度较高的故事方向，方便你判断这一周该读些什么。</p>
+      </div>
+
+      <div class="editorial">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=720&q=70" alt="抹布小说网站编辑精选：书架与翻开的纸质书，象征小说连载更新" loading="lazy">
+          <div class="article-inner">
+            <span class="eyebrow">12 月 2 日</span>
+            <h3>冬季书单上线：适合慢读的长篇与短篇连缀</h3>
+            <p>本期抹布小说网站把《长街旧灯录》与《天台便利店》放在同一份书单里，一个适合整段投入，一个适合碎片时间翻两三节。编辑同时补上了三本完结作品的追更提示，方便想一口气读完的读者。</p>
+            <div class="article-foot">
+              <span>文 / 抹布小说网站编辑部</span>
+              <button class="icon-btn copy-btn" data-url="https://www.mabu-novel.example/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=720&q=70" alt="抹布小说网站连载动态：桌面上的笔记本与笔，记录章节进度" loading="lazy">
+          <div class="article-inner">
+            <span class="eyebrow">11 月 28 日</span>
+            <h3>悬疑板块观察：以物证推进的故事正在被更多读者接受</h3>
+            <p>《第七个冬天》与《旧港回声》在这一周的收藏数同时上升。读者反馈集中于“线索能自查”这一点——不依赖巧合，而是把关键信息铺在前文。抹布小说网站在章节后附上小提示，帮助读者回看伏笔。</p>
+            <div class="article-foot">
+              <span>文 / 抹布小说网站编辑部</span>
+              <button class="icon-btn copy-btn" data-url="https://www.mabu-novel.example/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=720&q=70" alt="抹布小说网站新书预告：整齐排列的书籍与阅读灯" loading="lazy">
+          <div class="article-inner">
+            <span class="eyebrow">11 月 21 日</span>
+            <h3>新书预告：《铁轨与麦田》开启现实题材长线连载</h3>
+            <p>作为抹布小说网站现实板块的新成员，这部作品选择了铁路与麦田这两个意象作为线索，用两代人的迁徙串起日常变化。编辑建议先读前六章再决定是否追更，题材特性在于耐心与回味。</p>
+            <div class="article-foot">
+              <span>文 / 抹布小说网站编辑部</span>
+              <button class="icon-btn copy-btn" data-url="https://www.mabu-novel.example/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:1.8rem">
+        <div class="band" aria-label="站内数据概览">
+          <div class="stat"><b>96</b><span>每日新增章节</span></div>
+          <div class="stat"><b>12,800+</b><span>在架小说数量</span></div>
+          <div class="stat"><b>5</b><span>主推题材板块</span></div>
+          <div class="stat"><b>30 天</b><span>书单更新周期</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="sec-alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2>抹布小说网站阅读指南：怎么选、怎么追、怎么读完</h2>
+        <p>同样的书，不同的读法会带来完全不同的体验。这一部分给出一套可执行的阅读方法，帮你在题材繁多的小说网站上更快找到合适位置。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>第一步：先定题材，再定长度</h3>
+          <p>抹布小说网站的每个板块都标注了连载状态与章节规模。想轻松入坑，可以先从二十万字左右的完结作品开始；想长期陪伴，就挑稳定日更的长线连载。</p>
+        </div>
+        <div class="feature">
+          <h3>第二步：用试读前三章做判断</h3>
+          <p>三章足以判断文风、叙事节奏与人物是否立得住。若三章之内还找不到你想追问的问题，换一本通常比硬读更明智。</p>
+        </div>
+        <div class="feature">
+          <h3>第三步：建立自己的追更节奏</h3>
+          <p>把想读的书加入收藏，每周固定一个时间集中读新章，比零散刷新更省心。抹布小说网站的收藏状态会保留在本地，方便反复进入。</p>
+        </div>
+        <div class="feature">
+          <h3>第四步：善用榜单与书单交叉选择</h3>
+          <p>热度榜适合判断当下讨论度，编辑书单适合发现被低估的作品，完结榜适合只想一口气读完的读者。三者结合，选书命中率明显更高。</p>
+        </div>
+        <div class="feature">
+          <h3>第五步：读完留一句真实评价</h3>
+          <p>点赞与评论不只为作者加油，也是在为后来者提供参考。你的短评会帮助抹布小说网站把更合适的故事推到更合适的人面前。</p>
+        </div>
+        <div class="feature">
+          <h3>常见误区：追更不等于频繁刷新</h3>
+          <p>把阅读当作长期习惯，比一次读完更有效。设定合理的追更频率，给故事和自己都留出呼吸的空间。</p>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:2rem">
+        <div>
+          <span class="eyebrow">Join In</span>
+          <h2>有想推荐的故事？告诉我们书名</h2>
+          <p>如果你在自己的书单里发现了值得被更多人看到的小说，欢迎通过投稿入口提交书名与简短理由。抹布小说网站会在下一期书单中优先评估读者推荐，让好故事更快被找到。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="openSubmit">我要投稿推荐</button>
+            <a class="btn btn-outline" href="#bookshelf">返回热门书单</a>
+          </div>
+        </div>
+        <div class="feature" style="margin:0">
+          <h3>投稿小贴士</h3>
+          <p>写明题材、连载状态与推荐理由三句话即可。标注是否已完结，能显著提高入选下一期书单的概率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于抹布小说网站的常见问题</h2>
+        <p>集中回答读者最常问到的几个问题，涉及使用方式、阅读体验与内容更新节奏。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">抹布小说网站需要注册才能阅读吗？</button>
+          <div class="faq-a"><p>基础阅读无需注册，打开书单即可进入章节页。收藏、点赞等互动状态保存在你自己的浏览器本地，便于下次继续。若你希望跨设备同步书架，可以在后续开放账号功能时再绑定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">书单里的“连载中”和“已完结”有什么区别？</button>
+          <div class="faq-a"><p>“连载中”表示故事仍在持续更新，适合习惯追更的读者；“已完结”表示全部章节已经上线，可以连续阅读。选书时结合更新状态与章节规模，能避免读一半等待的落差感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么某些章节读起来比较长？</button>
+          <div class="faq-a"><p>长篇连载会按叙事单元组织章节，部分关键情节章节会包含更多细节。抹布小说网站在这些章节提供了阅读进度提示，你可以分两次读完，不影响对上下文的理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">在手机上阅读时网络不稳定怎么办？</button>
+          <div class="faq-a"><p>抹布小说网站对图片做了延迟加载，弱网时优先呈现文字内容。如果章节加载缓慢，可以稍等片刻再翻页，通常页面会保留已加载的正文，不会反复重排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">书单多久更新一次？</button>
+          <div class="faq-a"><p>热门书单以 30 天为周期更新一次，连载动态每周更新，完结榜随新完结作品随时调整。遇到读者集中推荐的作品，会在下一期书单中优先纳入评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何把喜欢的书分享给朋友？</button>
+          <div class="faq-a"><p>在任意书单卡片或动态文章中，可以使用“复制链接”按钮获取当前页面地址；也可在章节页直接复制，发送给朋友后对方即可打开同一篇内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>抹布小说网站</h3>
+        <p>抹布小说网站专注免费在线阅读与热门连载推荐，覆盖都市、玄幻、悬疑、言情、现实五大题材。我们相信轻松、清爽、可持续的阅读体验，才是读者愿意长期停留的理由。</p>
+      </div>
+      <div>
+        <h3>题材板块</h3>
+        <ul>
+          <li><a href="#bookshelf">都市连载</a></li>
+          <li><a href="#bookshelf">玄幻幻想</a></li>
+          <li><a href="#bookshelf">悬疑推理</a></li>
+          <li><a href="#bookshelf">言情治愈</a></li>
+          <li><a href="#bookshelf">现实题材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#bookshelf">热门书单</a></li>
+          <li><a href="#features">阅读特色</a></li>
+          <li><a href="#news">连载动态</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提醒</h3>
+        <ul>
+          <li><a href="#guide">如何挑选适合的作品</a></li>
+          <li><a href="#guide">追更节奏建议</a></li>
+          <li><a href="#faq">弱网阅读提示</a></li>
+          <li><a href="#guide">读者推荐投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抹布小说网站 · 免费在线阅读与热门连载推荐</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">推荐一本好书</h3>
+    <p>填好书名与一句推荐理由，抹布小说网站编辑部会在后续书单中优先查看。</p>
+    <label for="submitBook">书名</label>
+    <input id="submitBook" type="text" placeholder="例如：第七个冬天">
+    <label for="submitReason">推荐理由</label>
+    <textarea id="submitReason" rows="3" placeholder="题材、更新状态、值得读的一点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-outline" id="closeModal" type="button">先不提交</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交推荐</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchTag = activeTag === '全部' || card.dataset.tag === activeTag;
+      var hay = (card.dataset.keyword + ' ' + card.textContent).toLowerCase();
+      var matchQ = !q || hay.indexOf(q) !== -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      resultNote.textContent = '没有找到匹配的作品，试试更换关键词或选择“全部”题材。';
+    } else {
+      resultNote.textContent = '当前显示 ' + shown + ' 本作品' + (activeTag !== '全部' ? '（题材：' + activeTag + '）' : '') + (q ? '，关键词：“' + searchInput.value.trim() + '”' : '') + '。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    var base = parseInt(btn.dataset.count,10);
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.textContent = (liked ? '♥ ' : '♥ ') + (liked ? base + 1 : base);
+      if(liked){ showToast('已为这本书点赞'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在本地书架找到' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = '已复制 ✓';
+          showToast('链接已复制，快分享给朋友吧');
+          setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+        }).catch(function(){
+          showToast('复制失败，请手动选择地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(x){ x.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var sendSubmit = document.getElementById('sendSubmit');
+
+  function toggleModal(show){
+    mask.classList.toggle('show', show);
+  }
+  openSubmit.addEventListener('click', function(){ toggleModal(true); });
+  closeModal.addEventListener('click', function(){ toggleModal(false); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) toggleModal(false); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ toggleModal(false); }
+  });
+  sendSubmit.addEventListener('click', function(){
+    var book = document.getElementById('submitBook').value.trim();
+    if(!book){
+      showToast('请先填写书名再提交');
+      return;
+    }
+    toggleModal(false);
+    document.getElementById('submitBook').value = '';
+    document.getElementById('submitReason').value = '';
+    showToast('推荐已收到，感谢你为抹布小说网站贡献书单');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
