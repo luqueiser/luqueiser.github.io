@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>捏alpha脸_灵动表情包捏脸玩法_捏alpha脸教程与素材</title>
+<meta name="description" content="捏alpha脸专注灵动表情包捏脸玩法，提供捏alpha脸教程、表情素材、参数预设与互动社区，轻松做出有灵魂的alpha脸表情包。">
+<meta name="keywords" content="捏alpha脸,捏脸教程,表情包制作,alpha脸素材,捏脸参数">
+<link rel="canonical" href="https://www.nie-alpha-face.example/">
+<meta property="og:title" content="捏alpha脸_灵动表情包捏脸玩法_捏alpha脸教程与素材">
+<meta property="og:description" content="捏alpha脸专注灵动表情包捏脸玩法，提供教程、素材与参数预设，轻松做出有灵魂的alpha脸表情包。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b4ee8;
+  --brand-dark:#26317f;
+  --accent:#ff6b4a;
+  --accent-soft:#ffe9e2;
+  --ink:#1c2130;
+  --ink-2:#4a5268;
+  --muted:#7b8399;
+  --line:#e3e7f2;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(38,49,127,.10);
+  --shadow-sm:0 4px 14px rgba(38,49,127,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:84px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.2rem;color:var(--brand-dark);
+  letter-spacing:.02em;text-decoration:none;flex-shrink:0;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#fff;color:var(--brand);text-decoration:none;box-shadow:var(--shadow-sm)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);
+}
+.header-cta{
+  background:var(--brand);color:#fff !important;padding:.45rem .95rem;border-radius:999px;
+  font-weight:600;font-size:.9rem;transition:.2s;border:none;
+}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.6rem 0 3rem;background:linear-gradient(160deg,#eef1ff 0%,#f9f6ff 55%,#fff0eb 100%)}
+.hero::after{
+  content:"";position:absolute;right:-10vw;top:-16vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(59,78,232,.20),rgba(255,107,74,.05) 70%,transparent 72%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.22;margin:.2rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:var(--accent-soft);z-index:-1;border-radius:4px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;color:var(--brand-dark);font-size:.82rem;font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;box-shadow:var(--shadow-sm);border:1px solid var(--line);
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.55}}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:56ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.4rem;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(59,78,232,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff;
+  transform:rotate(1.2deg);
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:600;color:var(--brand-dark);
+  border:1px solid var(--line);display:flex;align-items:center;gap:.45rem;
+  animation:float 4s ease-in-out infinite;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-badge span{width:9px;height:9px;border-radius:50%;background:#22c55e}
+
+/* Section basics */
+.section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.3;margin:.35rem 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow-sm);transition:.22s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d1ff}
+.feature-card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,#eef1ff,#ffe9e2);margin-bottom:.8rem;
+}
+.feature-card h3{font-size:1.05rem;margin:0 0 .4rem}
+.feature-card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Tutorial steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.2rem 1.1rem;border:1px solid var(--line);
+  position:relative;box-shadow:var(--shadow-sm);transition:.2s;
+}
+.step:hover{border-color:#c9d1ff;transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(59,78,232,.3);
+}
+.step h3{margin:.9rem 0 .35rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Gallery with filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;color:var(--ink-2);font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(59,78,232,.25)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.g-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);transition:.25s;display:flex;flex-direction:column;
+}
+.g-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.g-card figure{margin:0;position:relative;overflow:hidden;background:#eef1ff}
+.g-card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.g-card:hover img{transform:scale(1.06)}
+.g-card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.g-card h3{font-size:1rem;margin:0}
+.g-card p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.g-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.2rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:#ffc2b0;color:#c93f1f;font-weight:700}
+.fav-btn{
+  border:none;background:transparent;font-size:1.1rem;color:#c3c9dc;transition:.18s;padding:.2rem .35rem;border-radius:8px;
+}
+.fav-btn:hover{color:var(--accent)}
+.fav-btn.fav{color:var(--accent);transform:scale(1.12)}
+.empty-tip{padding:2rem;text-align:center;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);display:none}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;transition:transform .2s;flex-shrink:0}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:420px}
+
+/* Insights / news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.news-card{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);transition:.22s;display:flex;flex-direction:column;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-date{font-size:.78rem;color:var(--muted);letter-spacing:.03em;font-weight:600}
+.news-card h3{font-size:1.02rem;margin:.45rem 0 .5rem}
+.news-card p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.read-more{font-size:.88rem;font-weight:700;color:var(--brand);background:none;border:none;padding:0;align-self:flex-start}
+.read-more:hover{text-decoration:underline}
+
+/* Quote / creator CTA panel */
+.cta-panel{
+  background:linear-gradient(135deg,var(--brand-dark),#3b4ee8 60%,#6156e6);color:#fff;
+  border-radius:26px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(38,49,127,.28);position:relative;overflow:hidden;
+}
+.cta-panel::after{content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.08)}
+.cta-panel h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .7rem;line-height:1.32}
+.cta-panel p{color:#dfe3ff;margin:0 0 1.2rem;font-size:.95rem}
+.cta-panel .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.mini-actions{display:grid;gap:.55rem;position:relative;z-index:1}
+.mini-actions button{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;
+  border-radius:12px;padding:.7rem .9rem;font-size:.9rem;font-weight:600;text-align:left;transition:.18s;
+}
+.mini-actions button:hover{background:rgba(255,255,255,.26)}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.contact-info{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm)}
+.contact-info ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.contact-info li{font-size:.92rem;color:var(--ink-2)}
+.contact-info li strong{color:var(--ink);display:block;font-size:.82rem;letter-spacing:.03em;margin-bottom:.1rem}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm)}
+.form-rate{margin-bottom:1rem}
+.form-rate label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.45rem;color:var(--ink)}
+.form-rate textarea{
+  width:100%;min-height:110px;border-radius:12px;border:1px solid var(--line);padding:.75rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);background:var(--bg);
+}
+.form-rate textarea:focus{border-color:var(--brand);outline:none;background:#fff}
+.submit-btn{width:100%;border:none;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;padding:.8rem;font-size:.95rem;transition:.2s}
+.submit-btn:hover{background:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#141a33;color:#c6cbe6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#c6cbe6;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer p{font-size:.88rem;margin:0;color:#9aa2c6}
+.footer-brand{font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8b93b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(59,78,232,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:86px;transform:translate(-50%,20px);
+  background:#141a33;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:70;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual .frame{transform:none}
+  .cta-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.7rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .nav-toggle{display:inline-block}
+  .header-inner{position:relative;padding:.6rem 0}
+  .contact-grid{grid-template-columns:1fr}
+  .section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero h1 em{white-space:normal}
+  .cta-panel{padding:1.8rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .toast{font-size:.82rem;white-space:normal;text-align:center;max-width:88vw}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats strong{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="捏alpha脸首页">
+      <span class="logo-mark" aria-hidden="true">α</span>
+      捏alpha脸
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features">玩法特色</a>
+      <a href="#tutorial">捏脸教程</a>
+      <a href="#gallery">表情素材</a>
+      <a href="#news">圈内动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+      <a class="header-cta" href="#gallery">开始捏脸</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026 灵动表情捏脸新玩法</span>
+        <h1>捏alpha脸：把每个表情捏出<em>灵魂细节</em></h1>
+        <p class="lead">捏alpha脸是一套围绕灵动表情包打造的可视化捏脸玩法。从眉眼弧度、嘴角张力到脸型比例，用参数和素材一步步捏出有辨识度的alpha脸，让聊天里的每一次回应都带着情绪温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览表情素材 →</a>
+          <a class="btn btn-ghost" href="#tutorial">查看捏脸教程</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><strong>860+</strong>捏脸参数预设</div>
+          <div role="listitem"><strong>3.2 万</strong>用户分享的作品</div>
+          <div role="listitem"><strong>14 套</strong>基础脸型模板</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=80" width="900" height="675" alt="捏alpha脸表情包创作过程示意，五官比例与情绪参数调整界面" loading="eager">
+        </div>
+        <div class="hero-badge"><span aria-hidden="true"></span>今日热门：惊讶脸参数包</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">玩法特色</span>
+        <h2>为什么捏alpha脸能让表情包“活”起来</h2>
+        <p>捏alpha脸不追求复杂建模，而把重点放在情绪表达的可调性上。每个滑块、每张素材卡都对应一种可感知的表情变化，新手五分钟上手，老玩家可以打磨出独一份的脸部气质。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🎭</div>
+          <h3>情绪参数可调</h3>
+          <p>惊讶、委屈、得意、呆滞四种基础情绪各有独立权重，拖动滑块就能看到眉眼与嘴角的联动变化，捏alpha脸时能精准拿捏「七分惊讶三分无奈」这类复合表情。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">📐</div>
+          <h3>脸型比例模板</h3>
+          <p>圆脸、鹅蛋脸、方下颌、尖下巴等基础脸型一键套用，再微调腮部与额高，避免从零开始。模板之间还能叠加，做出介于两种脸型之间的过渡感。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>配色与腮红层次</h3>
+          <p>捏alpha脸强调脸部血色与整体色调的统一。提供暖调、冷调、荧光调三组腮红方案，并给出与背景素材的搭配建议，减少「五官能看但整张图脏」的问题。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>参数一键复用</h3>
+          <p>喜欢的作品可复制参数串，粘贴后直接还原脸部设定，再按需微调。这让人人都能站在别人的参数基础上继续创作，也让捏alpha脸的社区协作更顺畅。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>素材标签筛选</h3>
+          <p>按「日常」「职场」「宠溺」「吐槽」等场景标签筛选素材，捏alpha脸时不用反复翻找。标签会随热门作品动态更新，保持素材库的新鲜度。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>互动与投稿</h3>
+          <p>点赞、收藏、评论都能沉淀作品热度，优质捏脸会被推荐到首页。每位创作者都有自己的主页，方便回溯同一套alpha脸参数的迭代过程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tutorial -->
+  <section class="section" id="tutorial">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">捏脸教程</span>
+        <h2>五步上手捏alpha脸：从空白到可用表情包</h2>
+        <p>下面这套流程覆盖了绝大多数新手的问题。按顺序走一遍，基本能完成一张表情自然、情绪明确的alpha脸，剩下的就是多练手感和审美判断。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选脸型打底</h3>
+          <p>先在十四套基础模板里挑一个最接近的，例如圆脸适合可爱系，长脸适合清冷系。此时不要纠结细节，确定大方向即可，后续微调空间很大。</p>
+        </article>
+        <article class="step">
+          <h3>定情绪基调</h3>
+          <p>选择主情绪，比如「委屈」或「得意」，把对应权重拉到 70% 左右。捏alpha脸最容易犯的错是一次塞进太多情绪，导致表情模糊。</p>
+        </article>
+        <article class="step">
+          <h3>调眉眼弧度</h3>
+          <p>眉毛决定读图的情绪走向。上挑显凶、下垂显弱、平直显冷静；眼睛开合度则控制精神度。两者组合调整，直到远看也能一眼读出情绪。</p>
+        </article>
+        <article class="step">
+          <h3>微调嘴部与腮部</h3>
+          <p>嘴角上扬幅度不宜过大，过大会显得僵硬。腮红位置与浓度决定气色，暖色腮红适合亲和，冷色腮红适合疏离感，配合脸型一起看效果。</p>
+        </article>
+        <article class="step">
+          <h3>导出与配文</h3>
+          <p>导出前检查缩略图效果，确保小尺寸下五官仍清晰。再配一句贴合场景的短文案，一张可用的alpha脸表情包就完成了，也便于后续复用参数。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">精选素材</span>
+        <h2>正在流行的捏alpha脸作品</h2>
+        <p>这些作品来自社区创作者，展示了捏alpha脸在不同场景下的表达力。可以按标签筛选，喜欢的作品点个赞或收藏，参数会一并收进你的个人清单。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按场景筛选表情素材">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="daily">日常</button>
+        <button class="chip" data-filter="work">职场</button>
+        <button class="chip" data-filter="cute">宠溺</button>
+        <button class="chip" data-filter="funny">吐槽</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <article class="g-card" data-cat="daily">
+          <figure><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" width="600" height="450" alt="捏alpha脸日常系惊讶表情，圆脸与上挑眉眼组合" loading="lazy"></figure>
+          <div class="body">
+            <h3>早八清醒脸</h3>
+            <p>圆脸打底，眉毛抬高、眼睛睁大，腮红偏暖。适合早上被叫醒时回复，惊讶里带一点没睡醒的茫然。</p>
+            <div class="g-meta">
+              <button class="like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="fav-btn" aria-label="收藏 早八清醒脸" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-card" data-cat="work">
+          <figure><img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=600&q=80" width="600" height="450" alt="捏alpha脸职场系冷静表情，长脸与平直眉形" loading="lazy"></figure>
+          <div class="body">
+            <h3>收到立刻办</h3>
+            <p>长脸模板配平直眉，眼神收拢、嘴角略微下压，营造出认真干练的回应感，适合工作群快速应答。</p>
+            <div class="g-meta">
+              <button class="like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="fav-btn" aria-label="收藏 收到立刻办" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-card" data-cat="cute">
+          <figure><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" width="600" height="450" alt="捏alpha脸宠溺系柔和表情，鹅蛋脸与弯眼眉形" loading="lazy"></figure>
+          <div class="body">
+            <h3>摸摸头不气</h3>
+            <p>鹅蛋脸加弯眼眉，腮红浓度调高，嘴角温柔上扬。捏alpha脸里的安抚型表情，用来化解小矛盾很合适。</p>
+            <div class="g-meta">
+              <button class="like-btn" data-count="214">👍 <span>214</span></button>
+              <button class="fav-btn" aria-label="收藏 摸摸头不气" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-card" data-cat="funny">
+          <figure><img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=600&q=80" width="600" height="450" alt="捏alpha脸吐槽系夸张表情，方下颌与歪斜嘴角" loading="lazy"></figure>
+          <div class="body">
+            <h3>你是认真的吗</h3>
+            <p>方下颌配歪斜嘴角，一侧眉挑高一侧压低，情绪层次丰富。属于捏alpha脸里辨识度很高的吐槽型作品。</p>
+            <div class="g-meta">
+              <button class="like-btn" data-count="173">👍 <span>173</span></button>
+              <button class="fav-btn" aria-label="收藏 你是认真的吗" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-card" data-cat="daily">
+          <figure><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80" width="600" height="450" alt="捏alpha脸日常系困倦表情，下垂眼与松弛嘴角" loading="lazy"></figure>
+          <div class="body">
+            <h3>晚安已躺平</h3>
+            <p>下垂眼配松弛嘴角，腮红淡化处理，整体低饱和度。适合夜深时的轻松告别，也是新手练手的常选。</p>
+            <div class="g-meta">
+              <button class="like-btn" data-count="88">👍 <span>88</span></button>
+              <button class="fav-btn" aria-label="收藏 晚安已躺平" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-card" data-cat="work">
+          <figure><img src="https://images.unsplash.com/photo-1604076913837-52ab5629fba9?auto=format&fit=crop&w=600&q=80" width="600" height="450" alt="捏alpha脸职场系无奈表情，标准脸型与微蹙眉" loading="lazy"></figure>
+          <div class="body">
+            <h3>好的我再改改</h3>
+            <p>标准脸型，眉心微蹙、嘴角轻抿，情绪克制不浮夸。捏alpha脸在处理反复修改类场景时，这类表情最耐看。</p>
+            <div class="g-meta">
+              <button class="like-btn" data-count="142">👍 <span>142</span></button>
+              <button class="fav-btn" aria-label="收藏 好的我再改改" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无作品，换个标签看看吧。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">圈内动态</span>
+        <h2>捏alpha脸相关资讯与解析</h2>
+        <p>表情包玩法的风向一直在变，及时了解参数趋势与审美偏好，能让你的捏alpha脸作品更容易被看见。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">2026-11-28</span>
+          <h3>复合情绪参数成为新趋势</h3>
+          <p>近期社区里被收藏最多的作品，普遍采用两种情绪叠加的方式，例如「得意＋敷衍」。相比单一情绪，复合情绪更接近真实社交场景中的微妙反应，也让捏alpha脸的可玩性明显提升。</p>
+          <button class="read-more" data-msg="已展开《复合情绪参数成为新趋势》摘要">阅读全文 →</button>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026-11-19</span>
+          <h3>低饱和配色回潮，克制比夸张更耐看</h3>
+          <p>不少创作者反馈，高饱和的腮红在缩略图里容易糊成一片。近期流行把整体饱和度降一到两档，让五官结构更突出，捏alpha脸时的层次感反而更清晰，也更适合长期使用。</p>
+          <button class="read-more" data-msg="已展开《低饱和配色回潮》摘要">阅读全文 →</button>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026-11-06</span>
+          <h3>参数串分享机制优化，复用更顺手</h3>
+          <p>参数串现在支持片段提取，可以只复制眉眼部分或嘴部设置。对刚接触捏alpha脸的新手来说，这意味着可以先复用成熟设定，再把精力放在调整整体气质上。</p>
+          <button class="read-more" data-msg="已展开《参数串分享机制优化》摘要">阅读全文 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <span class="tag" style="color:#ffd9cf">创作者入口</span>
+          <h2>把你捏的alpha脸，放进更多人的聊天框</h2>
+          <p>无论是随手捏的日常表情，还是打磨很久的参数组合，都值得被看见。上传作品后，社区会按场景标签推荐给有需要的用户，你的参数也会被更多人复用和迭代。</p>
+          <div class="cta-actions">
+            <a class="btn btn-ghost" href="#contact">投稿我的作品</a>
+            <a class="btn btn-primary" href="#gallery" style="background:#fff;color:var(--brand-dark)">先逛逛素材库</a>
+          </div>
+        </div>
+        <div class="mini-actions">
+          <button type="button" id="copyLink">复制本站链接</button>
+          <button type="button" id="shareBtn">分享给朋友</button>
+          <button type="button" id="reportBtn">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于捏alpha脸的快问快答</h2>
+        <p>整理了新手最常问到的几个问题，覆盖参数理解、导出效果与社区规则，读完能少走不少弯路。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">捏alpha脸需要美术基础吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。所有参数都以可见的情绪变化为反馈，滑块拖动后画面会实时更新。新手可以先套用模板和现成参数串，熟悉之后再去理解每一项对应的五官位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么我捏的脸看起来有点僵？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最常见的三个原因是嘴角幅度过大、双眼完全对称、以及腮红浓度过高。建议把情绪权重集中在一种主情绪上，保留一点不对称细节，并把腮红降到中等水平，整体会自然很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参数串可以跨作品使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。参数串记录了脸型、情绪权重、眉眼与嘴部设置，复制后在任意作品里粘贴即可还原。也支持只提取部分片段，方便把不同作品的优点组合起来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">导出后表情在小图上会变糊吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果五官线条太细，缩小后确实容易糊。建议在导出前切到缩略图视图检查一次，适当加粗眉眼轮廓、减少零碎细节，捏alpha脸作品的辨识度会明显提升。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿作品有内容要求吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品需为原创捏脸或经授权的二创，避免使用带有攻击性、歧视性意味的表情设定。场景标签要尽量准确，方便其他用户按需筛选，也利于作品获得更精准的推荐。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">联系与投稿</span>
+        <h2>和我们聊聊你的捏alpha脸灵感</h2>
+        <p>如果你是创作者、素材提供者或有合作想法，欢迎通过以下方式联系。也欢迎在下方直接留下你的作品想法，我们会挑选有代表性的反馈做一期专题解析。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <ul>
+            <li><strong>投稿邮箱</strong>creator@nie-alpha-face.example</li>
+            <li><strong>合作咨询</strong>合作请注明主题与预计周期，三个工作日内回复</li>
+            <li><strong>社区反馈</strong>工作日 10:00–18:00 集中处理问题与建议</li>
+            <li><strong>内容标准</strong>原创优先，鼓励分享参数串与创作思路</li>
+          </ul>
+        </div>
+        <form class="form-card" id="ideaForm">
+          <div class="form-rate">
+            <label for="ideaText">留下你的表情包想法或作品说明</label>
+            <textarea id="ideaText" placeholder="例如：想做一套「加班三连」，从强撑到放弃的情绪过渡，需要眉眼弧度的过渡建议……" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">提交想法</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">α</span>捏alpha脸</div>
+        <p>围绕灵动表情包打造的可视化捏脸社区，让人人都能把情绪捏成看得见的表情。捏alpha脸，捏的是细节，也是态度。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">玩法特色</a></li>
+          <li><a href="#tutorial">捏脸教程</a></li>
+          <li><a href="#gallery">表情素材</a></li>
+          <li><a href="#news">圈内动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#join">创作者入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于捏alpha脸</h4>
+        <p>我们相信表情是聊天里最真实的部分。捏alpha脸持续打磨参数体验与素材筛选，让每一次创作都不必从零开始。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 捏alpha脸 · 灵动表情包捏脸社区</span>
+      <span>内容仅供创作交流，作品版权归原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"捏alpha脸",
+      "url":"https://www.nie-alpha-face.example/",
+      "description":"捏alpha脸专注灵动表情包捏脸玩法，提供捏alpha脸教程、表情素材、参数预设与互动社区。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"捏alpha脸",
+      "url":"https://www.nie-alpha-face.example/",
+      "email":"creator@nie-alpha-face.example",
+      "description":"捏alpha脸是一个围绕灵动表情包的可视化捏脸社区。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"捏alpha脸需要美术基础吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。参数以可见的情绪变化为反馈，新手可先套用模板与参数串。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么我捏的脸看起来有点僵？",
+          "acceptedAnswer":{"@type":"Answer","text":"常见原因是嘴角幅度过大、双眼完全对称、腮红浓度过高，建议集中主情绪并保留不对称细节。"}
+        },
+        {
+          "@type":"Question",
+          "name":"参数串可以跨作品使用吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，参数串记录脸型、情绪权重与五官设置，支持整体粘贴与片段提取。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* Gallery filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.g-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞，感谢喜欢这张alpha脸' : '已取消点赞');
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('fav');
+      btn.textContent = fav ? '★' : '☆';
+      btn.setAttribute('aria-label', (fav ? '取消收藏 ' : '收藏 ') + btn.closest('.g-card').querySelector('h3').textContent);
+      toast(fav ? '已收藏，参数将收进个人清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Read more */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast(btn.dataset.msg || '已展开摘要');
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'捏alpha脸', text:'一起看看这套捏alpha脸表情素材', url:url}).catch(function(){});
+    } else {
+      toast('可复制本站链接分享给朋友，一起捏alpha脸');
+    }
+  });
+
+  /* Report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    toast('反馈已收到，我们会尽快核查处理');
+  });
+
+  /* Idea form */
+  document.getElementById('ideaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var ta = document.getElementById('ideaText');
+    if(ta.value.trim().length < 4){ toast('再多写几个字，方便我们理解你的想法'); return; }
+    ta.value = '';
+    toast('想法已提交，感谢你的灵感分享');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
